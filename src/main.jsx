@@ -11,6 +11,7 @@ import Rimworld from "./pages/rimworld";
 import Posters from "./pages/posters";
 import Fanart from "./pages/fanart";
 import Art from "./pages/art";
+import Sona from "./pages/sona";
 import NotFound from "./pages/404";
 
 import Banner from "./components/banner";
@@ -55,6 +56,7 @@ createRoot(document.getElementById("root")).render(
                     <Route exact path="/posters" element={<Posters />} />
                     <Route exact path="/fanart" element={<Fanart />} />
                     <Route exact path="/art" element={<Art />} />
+                    <Route exact path="/sona" element={<Sona />} />
 
                     {projects.map(project => (
                         <Route
