@@ -21,7 +21,7 @@ export default function Index() {
 
             <Article>
 
-                <h3 style={{margin: "0"}}>And more!</h3>
+                <h3 style={{margin: "0"}}>Cubie!</h3>
                 <div style={{columnCount: "2", columnGap: "15px", padding: "15px"}}>
                     {head.map((src, index) => (
                             <a style={{textDecoration: "none"}}>
