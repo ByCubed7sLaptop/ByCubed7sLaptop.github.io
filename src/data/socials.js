@@ -6,8 +6,124 @@ export const Github = {
 
 export const Me = {
     name: import.meta.env.VITE_NAME,
-    title: "System Architect"
+    title: "Archetype Developer"
 };
+
+export const Enviroments = {
+
+}
+
+export const Technologies = [
+  {
+    name: "Node.js",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg",
+  },
+  {
+    name: "PptxGenJS",
+    imageSrc: "https://www.vectorlogo.zone/logos/pptxdev/pptxdev-official.svg",
+  },
+  {
+    name: "PyTorch",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg",
+  },
+  {
+    name: "Arduino",
+    imageSrc: "https://cdn.worldvectorlogo.com/logos/arduino-1.svg",
+  },
+  {
+    name: "YAML",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/yaml/yaml-plain.svg",
+  },
+  {
+    name: "Visual Basic",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/visualbasic/visualbasic-plain.svg",
+  },
+  {
+    name: "TypeScript",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg",
+  },
+  {
+    name: "Twilio",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/twilio/twilio-original.svg",
+  },
+  {
+    name: "Three.js",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg",
+  },
+  {
+    name: "TensorFlow",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
+  },
+  {
+    name: "VS Code",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-plain.svg",
+  },
+  {
+    name: "Visual Studio",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg",
+  },
+  {
+    name: "Vite",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/vite/vite-original.svg",
+  },
+  {
+    name: "SQLite",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-plain.svg",
+  },
+  {
+    name: "React",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+  },
+  {
+    name: "PyScript",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/pyscript/pyscript-plain-wordmark.svg",
+  },
+  {
+    name: "PyPI",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/pypi/pypi-plain.svg",
+  },
+  {
+    name: "PyCharm",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-plain.svg",
+  },
+  {
+    name: "OpenTelemetry",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/opentelemetry/opentelemetry-plain.svg",
+  },
+  {
+    name: "OpenAPI",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-plain.svg",
+  },
+  {
+    name: "OpenAL",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/openal/openal-plain.svg",
+  },
+  {
+    name: "NumPy",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-plain.svg",
+  },
+  {
+    name: "NuGet",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/nuget/nuget-original.svg",
+  },
+  {
+    name: "npm",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-plain.svg",
+  },
+  {
+    name: "Maven",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-plain.svg",
+  },
+  {
+    name: "Matplotlib",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-plain.svg",
+  },
+  {
+    name: "Markdown",
+    imageSrc: "https://raw.githubusercontent.com/devicons/devicon/master/icons/markdown/markdown-original.svg",
+  },
+];
+
 
 export const Cv = {
     stock: {

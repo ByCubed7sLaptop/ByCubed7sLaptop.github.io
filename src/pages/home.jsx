@@ -10,11 +10,12 @@ import Dots from "../components/dots.jsx";
 // import Card from "../components/card.jsx";
 import Socials from "../components/socialIcons.jsx";
 import Aes from "../components/aes.jsx";
-import { Me } from "../data/socials.js";
+import { Me, Technologies } from "../data/socials.js";
 
 import { PlasmaEngine, Infected, WizardRogue, MarioProject, PaperRogue } from "../data/projects.js";
 import HorizontalScroll from "../components/horizontalScroll.jsx";
 
+import styles from "./home.module.css"
 
 export default function Index() {
     // <Part>
@@ -39,33 +40,17 @@ export default function Index() {
 
             <Article>
                 <Part contentStyle={{ minHeight: "10em" }}>
-                    <div
-                        style={{
-                            float: "left",
-                            width: "48%",
-                            height: "100%",
-                            marginTop: "7em",
-                            marginRight: "2%"
-                        }}
-                    >
-                        <div
-                            style={{
-                                letterSpacing: "-0.05em",
-                                float: "right",
-                                lineHeight: "50px",
-                                textAlign: "right"
-                            }}
-                        >
+                    <div className={styles.title}>
+                        <div className={styles.titleRight}>
                             <h1 style={{ fontSize: "3em", margin: "0" }}>{Me.name}</h1>
                             <h1 style={{ color: "purple", margin: "0 0 0 10px", fontSize: "2em" }}>
                                 {Me.title}
                             </h1>
                             <div style={{
-                                maxWidth: "500px",
+                                maxWidth: "400px",
                                 float: "right", lineHeight: "initial"
                             }}>
-                                Archetype developer & software
-                                engineer <br /> Passionate for programming, innovation and collaboration
+                                Passionate for programming, innovation and collaboration
                             </div>
 
                             <div style={{ maxWidth: "500px", lineHeight: "initial", transform: "translate(20px, 30px)" }}>
@@ -81,7 +66,7 @@ export default function Index() {
 
                     </div>
 
-                    <div style={{ float: "left", width: "50%" }}>
+                    <div className={styles.titleIcon}>
                         <img
                             src="./Court Jester.png"
                             style={{
@@ -96,19 +81,17 @@ export default function Index() {
                 </Part>
 
                 <Part style={{ backgroundColor: "var(--accent)" }}>
-                    <Row>
+                    <Subtitle style={{ color: "purple", padding: "0 1em", margin: "0" }}>
+                        Hello!
+                    </Subtitle>
+                    <div className={styles.row}>
                         <div style={{ padding: "1em", minWidth: "30%" }}>
-                            <Subtitle style={{ color: "purple" }}>
-                                Hello!
-                            </Subtitle>
                             I'm {Me.name}, over the years I have developed a huge personal background in computer
                             science, game dev and programming. I have developed a diverse set of skills that enable me to tackle
                             complex projects across all domains.
-
-                            <br />
                             <br />
                         </div>
-                        <div style={{ padding: "1em", paddingTop: "3em" }}>
+                        <div style={{ padding: "1em", paddingTop: "1em" }}>
                             My journey has gone through the creation of
                             high-performance applications utilizing C++ and .NET
                             Core, as well as the development of games and applications using
@@ -120,118 +103,85 @@ export default function Index() {
                             <br />
                             I look forward to connecting with you!
                         </div>
-                    </Row>
+                    </div>
                 </Part>
 
                 <Part>
-                    <ImageCollectionRow
-                        style={{
-                            justifyContent: "space-evenly",
-                            maxWidth: "1150px",
-                            margin: "1em auto",
-                            height: "10em"
-                        }}
-                        images={[
-                            "languages/Unity.png",
-                            "languages/Godot.png",
-                            "languages/Unreal.png",
-                            "languages/CPlusCSharpPythonJava.png",
-                            "languages/HtmlCssJs.png",
-                            "languages/DirectXOpenGL.png",
-                        ]}
-                    />
+                <div className={styles.featuredLogos}>
+                    <img src="languages/Unity.png" alt="Unity" />
+                    <img src="languages/Godot.png" alt="Godot" />
+                    <img src="languages/Unreal.png" alt="Unreal Engine" />
+                    <img src="languages/CPlusCSharpPythonJava.png" alt="Programming Languages" />
+                    <img src="languages/HtmlCssJs.png" alt="HTML, CSS and JavaScript"/>
+                    <img src="languages/DirectXOpenGL.png" alt="DirectX and OpenGL" />
+                </div>
 
-                    <HorizontalScroll style={{ height: "3em", width: "150%", transform: "translate(-18%,0)" }} speed="1">
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://camo.githubusercontent.com/d301c9e3a1d71bd0d78474a7083e834bf077ec8e6a8b36b784b8c421f1c9ef21/68747470733a2f2f7777772e766563746f726c6f676f2e7a6f6e652f6c6f676f732f707074726465762f707074726465762d6f6666696369616c2e737667" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://camo.githubusercontent.com/31c41a7e1d08f46fb7e204ee09c48c8697b69616c44d87e9fd51c3108679b6eb/68747470733a2f2f7777772e766563746f726c6f676f2e7a6f6e652f6c6f676f732f7079746f7263682f7079746f7263682d69636f6e2e737667" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://camo.githubusercontent.com/48d901d5fed509b5f2dd13ecb8246653f66e655d5e7838450460b04360942a43/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f61726475696e6f2d312e737667" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/yaml/yaml-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/visualbasic/visualbasic-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/typescript/typescript-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/twilio/twilio-original.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/threejs/threejs-original.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/tensorflow/tensorflow-original.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/vscode/vscode-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/visualstudio/visualstudio-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/vite/vite-original.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/vitejs/vitejs-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/sqlite/sqlite-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/react/react-original.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/pyscript/pyscript-plain-wordmark.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/pypi/pypi-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/pycharm/pycharm-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/opentelemetry/opentelemetry-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/openapi/openapi-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/openal/openal-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/numpy/numpy-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/nuget/nuget-original.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/npm/npm-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/nodejs/nodejs-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/maven/maven-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/matplotlib/matplotlib-plain.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                        <img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/markdown/markdown-original.svg" style={{ height: "100%", filter: "brightness(0) invert()" }} loading="lazy" />
-                    </HorizontalScroll>
+                <div className={styles.logoSlider}>
+                  <div className={styles.logoTrack}>
+                  {[...Technologies, ...Technologies].map((tech) => (
+                    <img
+                      key={tech.name}
+                      src={tech.imageSrc}
+                      alt={tech.name}
+                    />
+                  ))}
+                  </div>
+                </div>
 
                     <h3 style={{ textAlign: "center" }}>100+ Projects deployed across so <i>so</i> many environments<br /><small>(ask me about them!)</small></h3>
                 </Part>
 
                 <Part
                     style={{ backgroundColor: "var(--accent)" }}
-                    contentStyle={{ maxWidth: "1500px" }}
+                    contentStyle={{  }}
                 >
                     <Subtitle>Game Dev</Subtitle>
 
-                    <Row
+                    <div
                         style={{
+                            display: "flex",
+                            flexWrap: "wrap",
                             minHeight: "350px",
-                            marginBottom: "2em"
+                            marginBottom: "2em",
+                            justifyContent: "center",
                         }}
                     >
                         <ProjectBox
                             fromProject={PlasmaEngine}
-                            style={{ width: "32%" }}
+                            className={styles.projectBox}
                         />
 
                         <ProjectBox
                             fromProject={WizardRogue}
-                            style={{ width: "32%" }}
+                            className={styles.projectBox}
                         />
 
                         <ProjectBox
                             fromProject={Infected}
-                            style={{ width: "32%" }}
+                            className={styles.projectBox}
                         />
-                    </Row>
 
-                    <Row
-                        style={{
-                            height: "200px",
-                            marginBottom: "2em",
-                            justifyContent: "center"
-                        }}
-                    >
                         <ProjectBox
                             fromProject={MarioProject}
-                            style={{ width: "20%", marginRight: "1em" }}
+                            className={styles.projectBox}
                         />
 
                         <ProjectBox
                             fromProject={PaperRogue}
-                            style={{ width: "20%", marginLeft: "1em" }}
+                            className={styles.projectBox}
                         />
-                    </Row>
+                    </div>
 
                     <div>
                         <a href="projects">SEE MORE ✨</a>
                     </div>
                 </Part>
 
-                <Part contentStyle={{ maxWidth: "1500px" }}></Part>
+                <Part contentStyle={{  }}></Part>
 
                 <Part
                     style={{ backgroundColor: "var(--accent)" }}
-                    contentStyle={{ maxWidth: "1500px" }}
+                    contentStyle={{  }}
                 >
                     <Subtitle>Art & Design</Subtitle>
 
@@ -291,11 +241,11 @@ export default function Index() {
 
                 </Part>
 
-                <Part contentStyle={{ maxWidth: "1500px" }}></Part>
+                <Part contentStyle={{  }}></Part>
 
                 <Part
                     style={{ backgroundColor: "var(--accent)" }}
-                    contentStyle={{ maxWidth: "1500px" }}
+                    contentStyle={{  }}
                 >
                     <Subtitle>3D modeling</Subtitle>
 
@@ -335,11 +285,11 @@ export default function Index() {
 
                 </Part>
 
-                <Part contentStyle={{ maxWidth: "1500px" }}></Part>
+                <Part contentStyle={{  }}></Part>
 
                 <Part
                     style={{ backgroundColor: "var(--accent)" }}
-                    contentStyle={{ maxWidth: "1500px" }}
+                    contentStyle={{  }}
                 >
                     <h3 style={{ textAlign: "center", marginTop: "0" }}>Come find me!</h3>
                     <Socials />

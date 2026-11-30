@@ -1,7 +1,7 @@
 import styles from "./projectBox.module.css"
 import { useState } from "react";
 
-export default function ProjectBox({ fromProject, style, insideStyle }) {
+export default function ProjectBox({ fromProject, style, insideStyle, className }) {
     const [isHovered, setIsHovered] = useState(false);
 
     if (fromProject === undefined) return <></>;
@@ -18,7 +18,7 @@ export default function ProjectBox({ fromProject, style, insideStyle }) {
     };
 
     return (
-        <div className={`${styles.projectBox} ${hasBlog ? styles.hasBlog : ""}`} style={style}
+        <div className={`${styles.projectBox} ${hasBlog ? styles.hasBlog : ""} ${className}`} style={style}
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}>
             <a href={hasBlog ? fromProject.getFullShowcasePath() : undefined}>

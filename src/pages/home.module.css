@@ -1,0 +1,134 @@
+.title {
+  float: left;
+  width: 48%;
+  height: 100%;
+  margin-top: 7em;
+  margin-right: 2%;
+}
+
+.titleRight {
+  letter-spacing: -0.05em;
+  float: right;
+  line-height: 50px;
+  text-align: right;
+}
+
+.titleIcon {
+  float: left;
+  width: 50%;
+}
+
+@media (max-width: 600px) {
+  .titleIcon {
+    display: none;
+  }
+
+  .title {
+    width: 90%;
+    margin-top: unset;
+  }
+}
+
+.row {
+  display: flex;
+  justify-content: space-around;
+}
+
+@media (max-width: 600px) {
+  .row {
+    display: unset;
+  }
+}
+
+
+
+
+
+/* .imageContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.imageContainer img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .imageContainer {
+        gap: 10px;
+    }
+
+    .imageContainer img {
+        width: calc(33.333% - 10px);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+} */
+
+.featuredLogos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 14vw;
+    margin: 1em auto;
+}
+
+.featuredLogos img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.logoSlider {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+}
+
+.logoTrack {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 1rem;
+    animation: scroll 100s ease-in-out infinite;
+}
+
+.logoTrack img {
+    height: 60px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    flex-shrink: 0;
+}
+
+.logoSlider:hover .logoTrack {
+    animation-play-state: paused;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(25%);
+    }
+    50% {
+        transform: translateX(-25%);
+    }
+    100% {
+        transform: translateX(25%);
+    }
+}
+
+/* Projects */
+.projectBox {
+    min-width: 250px;
+    max-height: 300px;
+    margin: 5px;
+    flex-grow: 1;
+}
