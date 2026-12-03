@@ -32,9 +32,18 @@ def get_image_metadata(image_path):
         metadata["created"] = datetime.fromtimestamp(stat.st_ctime).isoformat()
 
     try:
+        timestamp = int(image_path.name.split()[0])
+        metadata["created"] = datetime.fromtimestamp(timestamp).isoformat()
+    except ValueError:
+        pass
+
+    try:
         with Image.open(image_path) as img:
             metadata["author"] = image_path.name.split(" by ")[1].split(".")[0].title()
             metadata["title"] = image_path.name.split(" by ")[0].replace("_", " ").title()
+
+            try: metadata["title"] = image_path.name.split(" by ")[0].split(" ")[1].replace("_", " ").title()
+            except: pass
 
             metadata["format"] = img.format
             metadata["mode"] = img.mode

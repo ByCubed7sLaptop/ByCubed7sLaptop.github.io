@@ -13,7 +13,7 @@ import {Friends, SocialToLink} from "../data/socials.js";
 
 import Fanart from "../data/fanart.json"
 
-const images = Fanart.sort((a, b) => Date.parse(a.created) - Date.parse(b.created));
+const images = Fanart.sort((a, b) => Date.parse(b.created) - Date.parse(a.created));
 const head = images.slice(0, -3).reverse();
 //  .map(value => ({ value, sort: Math.random() }))
 //  .sort((a, b) => a.sort - b.sort)
