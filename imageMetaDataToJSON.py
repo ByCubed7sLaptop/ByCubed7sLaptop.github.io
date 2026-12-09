@@ -42,8 +42,8 @@ def get_image_metadata(image_path):
             metadata["author"] = image_path.name.split(" by ")[1].split(".")[0].title()
             metadata["title"] = image_path.name.split(" by ")[0].replace("_", " ").title()
 
-            try: metadata["title"] = image_path.name.split(" by ")[0].split(" ")[1].replace("_", " ").title()
-            except: pass
+            if metadata["title"].split(" ")[0].isdigit():
+                metadata["title"] = " ".join(metadata["title"].split(" ")[1:])
 
             metadata["format"] = img.format
             metadata["mode"] = img.mode
